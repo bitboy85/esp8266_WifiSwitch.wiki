@@ -19,6 +19,7 @@ Currently the following features are implemented:
 ToDos (hope somebody will help at those points)
 - improve HTTP / CSS: I really tried my best but i think html and css is just a mess. Every improvement is welcome.
 - input validation: There is no input validation at all so some data might crash the device
+- License: Not sure about as i'm using third party libraries in it.
 
 Known Issues
 Sadly for an unknown reason the interrupt for factory reset seems to trigger randomly. That why its code is commented out and giving a time when this occurs. Any idea or bugfix to workaround is welcome :)
